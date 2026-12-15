@@ -1,0 +1,12 @@
+id,cliente,email,regiao,valor,status,data
+1,Ana,ana@exemplo.com,Sul,"1.250,00",pago,2026-12-01
+2,Bruno,bruno@exemplo.com,Sudeste,"890,50",pago,2026-12-02
+3,Carla,carla@exemplo.com,Sul,"430,00",pendente,2026-12-02
+4,Diego,diego@exemplo.com,Norte,"2.000,00",pago,2026-12-03
+2,Bruno,bruno@exemplo.com,Sudeste,"890,50",pago,2026-12-02
+5,Elisa,elisa@exemplo.com,Sudeste,"1.110,50",pago,2026-12-04
+6,Fabio,fabio@exemplo.com,Sul,"760,00",pago,2026-12-05
+7,Gabi,gabi@exemplo.com,Norte,"500,00",cancelado,2026-12-05
+8,Heitor,heitor@exemplo.com,Nordeste,"980,00",pago,2026-12-06
+9,Iris,iris@exemplo.com,Nordeste,"20,00",pago,2026-12-06
+10,Joao,joao@exemplo.com,Sudeste,,pago,2026-12-07

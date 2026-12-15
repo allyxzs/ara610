@@ -1,0 +1,47 @@
+[
+  {
+    "tipo": "filtrar",
+    "campo": "status",
+    "op": "=",
+    "valor": "pago"
+  },
+  {
+    "tipo": "converter",
+    "campos": {
+      "id": "inteiro",
+      "valor": "moeda",
+      "data": "data"
+    }
+  },
+  {
+    "tipo": "deduplicar",
+    "chave": [
+      "id"
+    ]
+  },
+  {
+    "tipo": "preencher",
+    "campos": {
+      "valor": 0
+    }
+  },
+  {
+    "tipo": "mascarar",
+    "campos": [
+      "email"
+    ]
+  },
+  {
+    "tipo": "agregar",
+    "grupo": "regiao",
+    "somas": {
+      "total": "valor"
+    },
+    "contar": "pedidos"
+  },
+  {
+    "tipo": "ordenar",
+    "campo": "total",
+    "ordem": "desc"
+  }
+]
