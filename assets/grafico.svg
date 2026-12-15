@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#1d2126"/>
+<text x="40" y="44" font-family="monospace" font-size="24" fill="#f2b544">ARA 610 · Transformador de Dados</text>
+<text x="40" y="72" font-family="monospace" font-size="14" fill="#c9d1d9">linhas por etapa da refinaria (demo offline)</text>
+<text x="40" y="119" font-family="monospace" font-size="14" fill="#e8e3d5">filtrar</text>
+<rect x="190" y="104" width="560.0" height="9" fill="#5b6672"/>
+<rect x="190" y="115" width="458.2" height="9" fill="#f2b544"/>
+<text x="760.0" y="120" font-family="monospace" font-size="13" fill="#c9d1d9">11 → 9</text>
+<text x="40" y="161" font-family="monospace" font-size="14" fill="#e8e3d5">converter</text>
+<rect x="190" y="146" width="458.2" height="9" fill="#5b6672"/>
+<rect x="190" y="157" width="458.2" height="9" fill="#f2b544"/>
+<text x="658.2" y="162" font-family="monospace" font-size="13" fill="#c9d1d9">9 → 9</text>
+<text x="40" y="203" font-family="monospace" font-size="14" fill="#e8e3d5">deduplicar</text>
+<rect x="190" y="188" width="458.2" height="9" fill="#5b6672"/>
+<rect x="190" y="199" width="407.3" height="9" fill="#f2b544"/>
+<text x="658.2" y="204" font-family="monospace" font-size="13" fill="#c9d1d9">9 → 8</text>
+<text x="40" y="245" font-family="monospace" font-size="14" fill="#e8e3d5">preencher</text>
+<rect x="190" y="230" width="407.3" height="9" fill="#5b6672"/>
+<rect x="190" y="241" width="407.3" height="9" fill="#f2b544"/>
+<text x="607.3" y="246" font-family="monospace" font-size="13" fill="#c9d1d9">8 → 8</text>
+<text x="40" y="287" font-family="monospace" font-size="14" fill="#e8e3d5">mascarar</text>
+<rect x="190" y="272" width="407.3" height="9" fill="#5b6672"/>
+<rect x="190" y="283" width="407.3" height="9" fill="#f2b544"/>
+<text x="607.3" y="288" font-family="monospace" font-size="13" fill="#c9d1d9">8 → 8</text>
+<text x="40" y="329" font-family="monospace" font-size="14" fill="#e8e3d5">agregar</text>
+<rect x="190" y="314" width="407.3" height="9" fill="#5b6672"/>
+<rect x="190" y="325" width="203.6" height="9" fill="#f2b544"/>
+<text x="607.3" y="330" font-family="monospace" font-size="13" fill="#c9d1d9">8 → 4</text>
+<text x="40" y="371" font-family="monospace" font-size="14" fill="#e8e3d5">ordenar</text>
+<rect x="190" y="356" width="203.6" height="9" fill="#5b6672"/>
+<rect x="190" y="367" width="203.6" height="9" fill="#f2b544"/>
+<text x="403.6" y="372" font-family="monospace" font-size="13" fill="#c9d1d9">4 → 4</text>
+<text x="40" y="438" font-family="monospace" font-size="13" fill="#8b949e">total refinado: R$ 7011.00 em 8 pedidos</text>
+</svg>
